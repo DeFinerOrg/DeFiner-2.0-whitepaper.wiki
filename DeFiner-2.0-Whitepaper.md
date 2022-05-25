@@ -8,7 +8,7 @@ Jason Wu  / June,2021
 
 **Abstract**
 
-This whitepaper introduces DeFiner 2.0 protocol, with both a decentralized architecture and a decentralized governance process. DeFiner is designed to develop into a self-governed digital lending ecosystem for users worldwide to easily access new financial opportunities, secured by blockchain technology. Using an innovative cross-chain application that simplifies user experience through “Off-Chain Agreement Matching with On-Chain Settlement”, DeFiner provides a trustworthy platform for lending and borrowing digital assets without any intermediary interference. By providing 24/7 global accessibility with significantly lower than traditional lending costs, our platform offers crypto holders the unique ability to unlock instant value from their digital capital. Our Proof of Premium(POP) mining token economy is designed and introduced to help DeFiner grow to be the first decentralized architecture and self-governed digital lending ecosystem. We intend to return the power of finance to the end user to promote financial inclusion and democratization.  
+This whitepaper introduces DeFiner 2.0, a protocol that allows the user to not only create the most configurable and decentralized lending pool, but it is completely permissionless and protects your privacy 100%. DeFiner 2.0 will include a Smart Contract Factory which produces a lending market on demand;  Configuration Features: To customize risk control & interest model, and a bridge to Money Market to help aggregate liquidity; Furthermore, with a Privacy Function to conduct a private balance transfer.
 
 Contents
 ========
