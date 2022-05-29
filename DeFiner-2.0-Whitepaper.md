@@ -142,8 +142,9 @@ The second mechanism DeFiner uses to ensure liquidity is through a secondary deb
 
 Liquidation is a good way of managing a borrower’s behavior and ensuring they repay the loan and interest. Currently, collateral on DeFiner is open for forced liquidation when LTV>= 85% (Read the liquidation mechanism details here). DeFiner 2.0 introduces a Review Terms mechanism if Loan-To-Value falls below 85%. Liquidation will happen if either one of the following criteria is met. The Review Terms mechanism provides more flexibility.
 
-##### Critirion 1:  Use the Borrow Reserve Factor (BRF) to control the lending currency reserve to ensure there is always liquidity for lenders to withdraw. BRF is calculated by lending currency Total Value Locked (TVL) divided by the total value of debt outstanding. BRF should always be between 0 to 10%. If BRF is equal to 0, the liquidation process will be triggered to bring the BRF back to 10%.
-##### Critirion 2: Use the time frame mechanism to trigger liquidation. Based on the terms, the liquidation process will be triggered periodically. During the configuration process, DeFiner 2.0 provides users with the option of 1-month, 3-month, 6-month, or 12-month terms. At the end of each term, the need for funds in the pool increases. This triggers the BRF requirement to change from 0-10% to 10-30%. During this period, if the BRF falls below 10%, the liquidation process will be triggered to bring the BRF back to 30%. The process is designed to give users a window to withdraw funds. The window will last for 7 days. After 7 days is up, the BRF requirement will change back to its normal level which is at 0-10%.
++ Critirion 1: Use the Borrow Reserve Factor (BRF) to control the lending currency reserve to ensure there is always liquidity for lenders to withdraw. BRF is calculated by lending currency Total Value Locked (TVL) divided by the total value of debt outstanding. BRF should always be between 0 to 10%. If BRF is equal to 0, the liquidation process will be triggered to bring the BRF back to 10%.
++ Critirion 2:
+  Use the time frame mechanism to trigger liquidation. Based on the terms, the liquidation process will be triggered periodically. During the configuration process, DeFiner 2.0 provides users with the option of 1-month, 3-month, 6-month, or 12-month terms. At the end of each term, the need for funds in the pool increases. This triggers the BRF requirement to change from 0-10% to 10-30%. During this period, if the BRF falls below 10%, the liquidation process will be triggered to bring the BRF back to 30%. The process is designed to give users a window to withdraw funds. The window will last for 7 days. After 7 days is up, the BRF requirement will change back to its normal level which is at 0-10%.
 
 ### Privacy
 Privacy protection is another critical matter in the current DeFi lending ecosystem. All transactions in DeFi are currently 100% public. Even though the user identity of each public address is not easily available, it is not “Mission Impossible” to identify a user and their related addresses through data analysis and mining. With the right know-how anyone can mine data with the identity or location of the wallet address. DeFiner believes that true financial freedom cannot be achieved without users having the option to make traceless transactions. 
@@ -288,6 +289,7 @@ FIN token is the nucleus within the DeFiner Ecosystem
 -----------------------------------------------------
 
 With the successful launch of the DeFiner HODLer market, phase I of DeFiner 2.0, it is a great opportunity to renovate our FIN tokenomics. The enhanced FINconomy will have more features to further benefit our FIN token holders and grow a loyal and committed community. 
+
 ![Figure 11](https://help.definer.org/hs-fs/hubfs/79da5a84f6d49ed9902029321a921d5-jpg.jpeg?width=1192&name=79da5a84f6d49ed9902029321a921d5-jpg.jpeg)
 
 *Figure. 11.* 
