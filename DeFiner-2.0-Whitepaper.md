@@ -40,8 +40,6 @@ Contents
 
 >[3.2 Where is the revenue from and how will we distribute it?](Where-is-the-revenue-from-and-how-will-we-distribute-it?)
 
-[4 References](#References)
-
 Introduction
 ============
 The Problem with Current DeFi Lending Protocols
