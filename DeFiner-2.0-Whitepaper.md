@@ -17,28 +17,30 @@ Contents
 
 >[1.1 The Problem with Current DeFi Lending Protocols](#the-problem-with-current-deFi-lending-protocols)
 
->[1.2 The Solution — DeFiner 2.0: A Permissionless and Configurable Lending Protocol with Privacy 100% Protected](#The-Solution—DeFiner-2.0-:-A-Permissionless-and-Configurable-Lending-Protocol-with-Privacy-100%-Protected)
+>[1.2 The Solution — DeFiner 2.0: A Permissionless, Configurable Lending Protocol with Privacy 100% Protected](#the-solution--definer-2.0-a-permissionless,-configurable-lending-protocol-with-privacy-100%-protected)
 
->[1.3 How does DeFiner 2.0 Works](#How-does-DeFiner-2.0-Works)
->>[1.3.1 Smart Contract Factory](#Smart-Contract-Factory)
+>[1.3 How does DeFiner 2.0 Works](#how-does-definer-2.0-works)
+>>[1.3.1 Smart Contract Factory](#smart-contract-factory)
 
->>[1.3.2 Configurations](Configurations)
+>>[1.3.2 Configurations](#configurations)
 
->>[1.3.3 Money Market to Aggregate Liquidity](#Money-Market-to-Aggregate-Liquidity)
+>>[1.3.3 Money Market to Aggregate Liquidity](#money-market-to-aggregate-liquidity)
 
->>[1.3.4 Privacy](#Privacy)
+>>[1.3.4 Privacy](#privacy)
  
->[1.4 DeFiner 2.0 Use Case](#DeFiner-2.0-Use-Case)
+>[1.4 DeFiner 2.0 Use Case](#definer-2.0-Use-Case)
 
->[1.5 Why DeFiner 2.0 is the Future of DeFi Lending](#Why-DeFiner-2.0-is-the-Future-of-DeFi-Lending)
+>[1.5 Why DeFiner 2.0 is the Future of DeFi Lending](#why-definer-2.0-is-the-future-of-deFi-lending)
 
-[2 Applications](#Applications)
->[2.1 DeFiner HODLer Market - HODL, BORROW, and EARN](#DeFiner-HODLer-Market-HODL-,-BORROW-,-and-EARN)
+[2 Applications](#applications)
+>[2.1 DeFiner HODLer Market - HODL, BORROW, and EARN](#definer-hodler-market-hodl-,-borrow-,-and-earn)
 
-[3 DeFiner 2.0 FIN Tokenomics](#DeFiner-2.0-FIN-Tokenomics)
->[3.1 What is FIN used for?](#What-is-FIN-used-for?)
+[3 DeFiner 2.0 FIN Tokenomics](#definer-2.0-fin-tokenomics)
+>[3.1 What is FIN used for?](#what-is-fin-used-for?)
 
->[3.2 Where is the revenue from and how will we distribute it?](Where-is-the-revenue-from-and-how-will-we-distribute-it?)
+>[3.2 Where is the revenue from and how will we distribute it?](#where-is-the-revenue-from-and-how-will-we-distribute-it?)
+
+[4 References](#references)
 
 Introduction
 ============
@@ -58,8 +60,8 @@ Once this lending problem is solved there are many possibilities, giving tremend
 
 *Figure. 1.* The problem for current DeFi Lending Protocols
 
-The Solution — DeFiner 2.0: A Permissionless and Configurable Lending Protocol with Privacy 100% Protected
-----------------------------------------------------------------------------------------------------------
+The Solution — DeFiner 2.0: A Permissionless, Configurable Lending Protocol with Privacy 100% Protected
+----------------------------------------------------------
 
 DeFiner’s next-generation product, DeFiner2.0, successfully solves this lending problem by creating a 100% permissionless lending protocol. In DeFiner 2.0 anyone can create their own lending pool by using any token or digital assets they choose.
 
