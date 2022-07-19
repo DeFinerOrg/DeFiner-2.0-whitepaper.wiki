@@ -17,9 +17,9 @@ Contents
 
 >[1.1 The Problem with Current DeFi Lending Protocols](#the-problem-with-current-deFi-lending-protocols)
 
->[1.2 The Solution — DeFiner 2.0: A Permissionless, Configurable Lending Protocol with Privacy 100% Protected](#the-solution--definer-2.0-a-permissionless,-configurable-lending-protocol-with-privacy-100%-protected)
+>[1.2 The Solution — DeFiner 2.0: A Permissionless, Configurable Lending Protocol with Privacy 100% Protected](#the-solution--definer-20-a-permissionless,-configurable-lending-protocol-with-privacy-100%-protected)
 
->[1.3 How does DeFiner 2.0 Works](#how-does-definer-2.0-works)
+>[1.3 How does DeFiner 2.0 Works](#how-does-definer-20-works)
 >>[1.3.1 Smart Contract Factory](#smart-contract-factory)
 
 >>[1.3.2 Configurations](#configurations)
@@ -28,14 +28,14 @@ Contents
 
 >>[1.3.4 Privacy](#privacy)
  
->[1.4 DeFiner 2.0 Use Case](#definer-2.0-Use-Case)
+>[1.4 DeFiner 2.0 Use Case](#definer-20-use-case)
 
->[1.5 Why DeFiner 2.0 is the Future of DeFi Lending](#why-definer-2.0-is-the-future-of-deFi-lending)
+>[1.5 Why DeFiner 2.0 is the Future of DeFi Lending](#why-definer-20-is-the-future-of-defi-lending)
 
 [2 Applications](#applications)
 >[2.1 DeFiner HODLer Market - HODL, BORROW, and EARN](#definer-hodler-market-hodl-,-borrow-,-and-earn)
 
-[3 DeFiner 2.0 FIN Tokenomics](#definer-2.0-fin-tokenomics)
+[3 DeFiner 2.0 FIN Tokenomics](#definer-20-fin-tokenomics)
 >[3.1 What is FIN used for?](#what-is-fin-used-for?)
 
 >[3.2 Where is the revenue from and how will we distribute it?](#where-is-the-revenue-from-and-how-will-we-distribute-it?)
