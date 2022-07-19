@@ -17,7 +17,7 @@ Contents
 
 >[1.1 The Problem with Current DeFi Lending Protocols](#the-problem-with-current-deFi-lending-protocols)
 
->[1.2 The Solution — DeFiner 2.0: A Permissionless, Configurable Lending Protocol with Privacy 100% Protected](#The-Solution—DeFiner-2.0:-A-Permissionless-Configurable-Lending-Protocol-with-Privacy-100%-Protected)
+>[1.2 The Solution — DeFiner 2.0: A Permissionless and Configurable Lending Protocol with Privacy 100% Protected](#The-Solution—DeFiner-2.0:-A-Permissionless-and-Configurable-Lending-Protocol-with-Privacy-100%-Protected)
 
 >[1.3 How does DeFiner 2.0 Works](#How-does-DeFiner-2.0-Works)
 >>[1.3.1 Smart Contract Factory](#Smart-Contract-Factory)
@@ -58,8 +58,8 @@ Once this lending problem is solved there are many possibilities, giving tremend
 
 *Figure. 1.* The problem for current DeFi Lending Protocols
 
-The Solution — DeFiner 2.0: A Permissionless, Configurable Lending Protocol with Privacy 100% Protected
--------------------------------------------------------------------------------------------------------
+The Solution — DeFiner 2.0: A Permissionless and Configurable Lending Protocol with Privacy 100% Protected
+----------------------------------------------------------------------------------------------------------
 
 DeFiner’s next-generation product, DeFiner2.0, successfully solves this lending problem by creating a 100% permissionless lending protocol. In DeFiner 2.0 anyone can create their own lending pool by using any token or digital assets they choose.
 
