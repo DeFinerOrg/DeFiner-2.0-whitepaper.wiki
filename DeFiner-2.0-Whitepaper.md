@@ -33,7 +33,7 @@ Contents
 >[1.5 Why DeFiner 2.0 is the Future of DeFi Lending](#why-definer-20-is-the-future-of-defi-lending)
 
 [2 Applications](#applications)
->[2.1 DeFiner HODLer Market - HODL BORROW and EARN](#definer-hodler-market-hodl-borrow-and-earn)
+>[2.1 DeFiner HODLer Market: HODL BORROW and EARN](#definer-hodler-market-hodl-borrow-and-earn)
 
 [3 DeFiner 2.0 FIN Tokenomics](#definer-20-fin-tokenomics)
 >[3.1 What is FIN used for?](#what-is-fin-used-for)
@@ -215,7 +215,7 @@ DeFiner 2.0 makes DeFi Lending what it should be.
 Applications
 ============
 
-DeFiner HODLer Market - HODL BORROW and EARN
+DeFiner HODLer Market: HODL BORROW and EARN
 --------------------------------------------
 We are excited to introduce the DeFiner HODLer Market, the first stage of DeFiner 2.0. DeFiner HODLer Market is a permission-less protocol enabling users to HODL, borrow, and earn any tokens.
 ### The Problem with DeFi Protocols 
