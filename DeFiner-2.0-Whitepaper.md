@@ -17,7 +17,7 @@ Contents
 
 >[1.1 The Problem with Current DeFi Lending Protocols](#the-problem-with-current-deFi-lending-protocols)
 
->[1.2 The Solution — DeFiner 2.0: A Permissionless and Configurable Lending Protocol with Privacy 100% Protected](#The-Solution—DeFiner-2.0:-A-Permissionless-and-Configurable-Lending-Protocol-with-Privacy-100%-Protected)
+>[1.2 The Solution — DeFiner 2.0: A Permissionless and Configurable Lending Protocol with Privacy 100% Protected](#The-Solution—DeFiner-2.0-:-A-Permissionless-and-Configurable-Lending-Protocol-with-Privacy-100%-Protected)
 
 >[1.3 How does DeFiner 2.0 Works](#How-does-DeFiner-2.0-Works)
 >>[1.3.1 Smart Contract Factory](#Smart-Contract-Factory)
