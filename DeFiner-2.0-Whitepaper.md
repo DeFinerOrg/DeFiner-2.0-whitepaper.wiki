@@ -33,7 +33,15 @@ Contents
 >[1.5 Why DeFiner 2.0 is the Future of DeFi Lending](#why-definer-20-is-the-future-of-defi-lending)
 
 [2 Applications](#applications)
->[2.1 DeFiner HODLer Market: HODL BORROW and EARN](#definer-hodler-market-hodl-borrow-and-earn)
+>[2.1 DeFiner HODLer Market](#definer-hodler-market)
+
+>>[2.1.1 HODL BORROW and EARN](#hodl-borrow-and-earn)
+
+>>[2.1.2 More than just lending and borrowing](#more-than-just-lending-and-borrowing)
+
+>>[2.1.3 The Treasure Hunting Program](#the-treasure-hunting-program)
+
+>[2.2 HODLer Market Benefits](#hodler-market-benefits)
 
 [3 DeFiner 2.0 FIN Tokenomics](#definer-20-fin-tokenomics)
 >[3.1 What is FIN used for?](#what-is-fin-used-for)
@@ -215,8 +223,11 @@ DeFiner 2.0 makes DeFi Lending what it should be.
 Applications
 ============
 
-DeFiner HODLer Market: HODL BORROW and EARN
---------------------------------------------
+DeFiner HODLer Market
+---------------------
+HODL BORROW and EARN
+--------------------
+
 We are excited to introduce the DeFiner HODLer Market, the first stage of DeFiner 2.0. DeFiner HODLer Market is a permission-less protocol enabling users to HODL, borrow, and earn any tokens.
 ### The Problem with DeFi Protocols 
 #### A. Mercenary Liquidity & the Death Spiral 
@@ -258,10 +269,85 @@ One advantage of the HODLer Market, as compared to purely locking up the token, 
 
 Once the community feels they are part of the project, they will farm, hodl, and promote the project; thus, avoiding the death spiral. 
 
-#### HODLer Market Benefits
-After implementing the HODLer Market, projects will enjoy a committed group of users and promoters. Since the community has been through ups and downs during the lock period, they will be more loyal to the project. At this stage, both the protocol and liquidity miners will achieve a win-win situation. The project and its community will grow together. No death spirals.
+More than just lending and borrowing
+------------------------------------
+HODLer Market can be used more than just lending and borrowing. Below are nine scenarios where users can utilize the HODLer Market in different ways. 
 
-### The Treasure Hunting Program 
+#### A. Token Lock-up 
+Following the Token Generation Event (TGE), new tokens are vested every certain period which generates high selling pressure. Finding a home for the upcoming liquidity seems more crucial than ever for projects. After all, as a project, the long-term goal is a loyal community. 
+
+This is when the DeFiner HODLer market comes into the picture. A project can utilize the lock-up function in the HODLer Market to encourage its community to HODL. The lock-up prevents high selling pressure and further prevents the token price drop. The HODLer Market effectively stops the death spiral and creates a healthy community. 
+
+On a sunny day, the community will feel satisfied as the token price goes up and they will help to promote the project due to the wealth effect. During a rainy day, the community has the option to borrow against the token locked instead of selling. 
+
+![Figure](https://help.definer.org/hs-fs/hubfs/Post%20TGE%20Lock-up.jpg?width=1376&name=Post%20TGE%20Lock-up.jpg)
+
+#### B. LP Token Lock-up 
+After TGE, the next step is to build a liquidity pool on DEX for token holders to trade.  The best way to reward the liquidity providers is via an LP pool. However, there are mercenary liquidity providers who only come to the farm, withdraw and sell. When the protocol reduces or stops the token rewards, liquidity miners will immediately move to other protocols offering higher rewards leaving a dead community behind. 
+
+With the HODLer market, projects can create a locked pool for their LP tokens which means users will get their LP token after a certain period. Only users who are committed and target for the long run are willing to lock their LP. HODLer market efficiently helps projects filter out mercenary liquidity providers and build a strong community.
+
+![Figure](https://help.definer.org/hs-fs/hubfs/Post%20TGE%20Lock-up.jpg?width=1376&name=Post%20TGE%20Lock-up.jpg)
+
+#### C. Auto Vesting 
+One creative use case for the HODLer Market is to use it as a vesting tool for projects right after TGE.  
+
+Interval Vesting: If the vesting schedule is based on an interval, it is even simpler with the HODLer Market. Projects can just deposit their about-to-issue token and configure a maturity date based on the schedule. The investors can claim the token after the maturity date. 
+![Figure](https://help.definer.org/hs-fs/hubfs/Auto%20Vesting_Interval%20Vesting.jpg?width=1376&name=Auto%20Vesting_Interval%20Vesting.jpg)
+
+Linear Vesting: If the vesting schedule is linear, the project can first issue a token to represent investors' position and then create a HODLer market using the about-to-issue token as a reward token and the position representation token as the base token. The project can vest the token by configuring the total amount of rewards that need to be issued based on the vesting schedule. 
+
+![Figure](https://help.definer.org/hs-fs/hubfs/Auto%20Vesting_Linear%20Vesting.jpg?width=1376&name=Auto%20Vesting_Linear%20Vesting.jpg)
+
+#### D. Unleash the Value of Unvested Tokens
+Vesting with the HODLer Market provides flexibility for investors. Investors can enjoy the benefit of automatically getting the token with a fully transparent release schedule and provide an extra protection layer for investors. 
+
+Once the project deposits their about-to-issue token into the HODLer Market, they will get a StToken to represent their positions. These tokens will be distributed to the investors. Investors can transfer their unvested token positions (StToken). The StTokens can also be traded on DEXes like UniSwap. This increases the liquidity of the unvested tokens which creates a win-win situation for both projects and investors. Moreover, investors can borrow against their unvested position to unlock some liquidity. 
+
+![Figure](https://help.definer.org/hs-fs/hubfs/Unleash%20the%20Value%20of%20Unvested%20Tokens.jpg?width=1376&name=Unleash%20the%20Value%20of%20Unvested%20Tokens.jpg)
+
+#### E. Salary Issuing 
+To create a strong bond between the project and team members, most token issuers choose to pay the team with a certain portion of their native token. However, some team members are risk-averse. Even if they want to hold the tokens, there are basic living expenses that need to be covered. These people tend to sell the tokens immediately upon receiving which is opposite to the original purpose of rewarding them with the project's native token. 
+
+With a HODLer market, projects can define a locking period for their native token when issuing tokens as a salary. Since the locked position can be used as collateral, team members can easily borrow against it. In this case, even risk-averse team members don't have to worry about running out of grocery money if they don't sell the tokens right away. They can hodl on without any pressure and count on a 10x or 100x return because of their hard work and contribution to the project. 
+
+![Figure](https://help.definer.org/hubfs/Team%20Salary%20Issuing%20with%20Locked%20Token-jpg.jpeg)
+
+#### F. Airdrop Locked Tokens 
+Airdrop events are no strangers to crypto projects. It's all about customer acquisition. The cost of which should always be lower than the Lifetime Value of the customer itself.  
+
+While airdrop events are a good way for customer acquis, it's a double sword. Airdrops also attract mercenary stakes which creates the same issue as the mercenary liquidity miners. Projects are not gaining customers and yet losing money over airdrops campaigns. The negative effects outweighed the marketing effect. 
+
+The HODLer market can successfully solve this situation by providing the projects with two options. Option 1 is a direct airdrop with a lock-up period. The projects can utilize the lock-up function and directly airdrop through the HODLer Market. Projects can simply deposit their airdrop token into the HODLer market and configure the maturity date. In return, they will get position tokens and distribute these to airdrop participants. Participants can directly withdraw the airdrop tokens upon maturity dates. This helps the projects filter out the mercenary stakers since they are looking to make some quick bucks.
+![Figure](https://help.definer.org/hs-fs/hubfs/Airdrop%20with%20Locked%20Tokens_1.jpg?width=1376&name=Airdrop%20with%20Locked%20Tokens_1.jpg)
+
+#### G. Leveraged Long Position
+For tokens right after TGE and just released for public trading, usually, there are few venues for their token holders to buy with leverage. 
+
+One of the creative ways that projects can do is to utilize the DeFiner HODLer market. Since token holders can borrow against the locked position, they can use the borrowed money to purchase more tokens in the secondary market and deposit the token once again to the HODLer market to earn more yield. The leveraged position encouraged the community to hodl ever more tokens. 
+
+As the trading volume and liquidity increase, projects can choose to increase the collateral factor which provides token holders even more leverage.
+
+![Figure](https://help.definer.org/hubfs/Leveraged%20Long%20Position-jpg.jpeg)
+
+#### H. Initial Loan Offering (ILO) 
+People have high expectations during ICO and IDO. Whether it's private investors or public sales investors, for every penny they invested, they are looking for 100x, 1000x, or even more.  Not reaching the desired rate will cause the spread of negative comments in the community. 
+
+The HODLer market gives the project an alternative. Instead of raising money from the token sale with high pressure and high expectations, projects can simply raise funds through debt. The project can deposit their unlaunched tokens with the specification of lock-up time and interest rate and borrow stablecoins against it. 
+
+With a more predictable rate and time, projects have better control of their token launching and market making. Also, this is a good way of gaining more retail investors through both the projects and DeFiner's community.
+
+![Figure](https://help.definer.org/hs-fs/hubfs/Initial%20Loan%20Offering%20(ILO).jpg?width=1376&name=Initial%20Loan%20Offering%20(ILO).jpg)
+
+#### I. Governance 
+DAO or projects can utilize HODLer Market to generate governance tokens to further facilitate their own governance. Once the community starts to deposit and lock their token in the HODLer market, they will receive a staked token (stToken) to represent their positions. DeFiner also provides a tool to convert the stToken into a voting token (veToken). Based on the number of stToken and lock period, the community will get veToken. The community can use these veToken to participate in their own governance process. 
+
+The benefit of comparing the veToken is that it efficiently filters out the short-term token holders and grants the voting power to the long-term supporters. Those supporters are the true voice of the community since they are willing to lock up their tokens and grow with the project. 
+
+![Figure](https://help.definer.org/hubfs/Governance-jpg.jpeg)
+
+The Treasure Hunting Program 
+----------------------------
 DeFiner is a strong believer in decentralization and DAOs. That's why we will be launching a special program to distribute the HODLer Market profit back to our community. We call it the Treasure Hunting Program. 
 
 Upon launching each HODLer Market, there will be a HODLer NFT associated with it. Both pool creators and pool promoters will be rewarded with "treasures" - NFTs that can be a “Gem,” “Sapphire,” or a “Diamond Hand.” These represent the status of the HODLer Club. In addition, treasure owners will be entitled to a certain percentage of the interest earned through the corresponding HODLer Market’s lifespan.
@@ -270,7 +356,11 @@ Upon launching each HODLer Market, there will be a HODLer NFT associated with it
 
 *Figure. 9.* Treasure Hunting Porgram Breakdown
 
-### DeFiner 2.0 - More Use Cases 
+HODLer Market Benefits
+----------------------
+After implementing the HODLer Market, projects will enjoy a committed group of users and promoters. Since the community has been through ups and downs during the lock period, they will be more loyal to the project. At this stage, both the protocol and liquidity miners will achieve a win-win situation. The project and its community will grow together. No death spirals.
+
+
 The DeFiner HODLer Market is just the first stage of DeFiner 2.0. Our full mission is to create a truly permissionless, configurable DeFi lending protocol with 100% privacy protection. 
 
 For DeFiner 2.0, we plan to introduce even more applications into our ecosystem over time, including NFTs, Initial Loan Offerings (ILOs), non-collateralized loans, off-chain asset-backed loans, fixed-rate loans, term loans, and additional offerings based on community feedback.
